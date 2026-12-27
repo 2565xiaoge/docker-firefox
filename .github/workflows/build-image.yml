@@ -4,7 +4,7 @@ on:
   # Branch pushes other than the default branch are covered by pull_request,
   # so each change is built once.  Keep this in sync with the default branch.
   push:
-    branches: ["master"]
+    branches: ["main"]
     tags: ["v*"]
   pull_request:
   workflow_dispatch:
