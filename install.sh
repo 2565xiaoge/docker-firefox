@@ -42,7 +42,7 @@ install_file compose.yaml 644 <<'EOF_COMPOSE'
 services:
   firefox:
     # 建议固定为 CI 发布的 :sha-<提交> 标签或 @sha256 digest。
-    image: ${FIREFOX_IMAGE:-ghcr.io/5121xiaoge/docker-firefox:latest}
+    image: ${FIREFOX_IMAGE:-ghcr.io/2565xiaoge/docker-firefox:latest}
     restart: unless-stopped
     security_opt:
       - no-new-privileges:true
@@ -337,7 +337,7 @@ if [ ! -f .env ]; then
     done
     exec 3<&-
     (umask 077 && cat > .env <<EOF_ENV
-FIREFOX_IMAGE=ghcr.io/5121xiaoge/docker-firefox:latest
+FIREFOX_IMAGE=ghcr.io/2565xiaoge/docker-firefox:latest
 FIREFOX_CONFIG_VOLUME=
 FIREFOX_BIND_IP=127.0.0.1
 FIREFOX_PORT=5800
